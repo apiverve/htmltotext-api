@@ -30,7 +30,7 @@ class htmltotextWrapper {
         this.baseURL = 'https://api.apiverve.com/v1/htmltotext';
 
         // Validation rules for parameters (generated from schema)
-        this.validationRules = {"html":{"type":"string","required":true}};
+        this.validationRules = {"html":{"type":"string","required":true},"mode":{"type":"string","required":false,"default":"auto"}};
     }
 
     /**

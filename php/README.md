@@ -27,7 +27,10 @@ use APIVerve\Htmltotext\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['html' => '<!doctype html> <html>  <head> <title>This is the title of the webpage!</title> </head> <body> <p>This is an example paragraph. Anything in the <strong>body</strong> tag will appear on the page, just like this <strong>p</strong> tag and its contents.</p> </body> </html>']);
+$response = $client->execute([
+    'html' => '<html><body><h1>Welcome</h1><p>This is a paragraph of text.</p><ul><li>Item 1</li><li>Item 2</li></ul></body></html>',
+    'mode' => 'auto'
+]);
 
 // Print the response
 print_r($response);

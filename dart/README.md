@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_htmltotext: ^1.2.6
+  apiverve_htmltotext: ^1.2.7
 ```
 
 Then run:

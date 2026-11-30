@@ -15,5 +15,11 @@ namespace APIVerve.API.HTMLtoText
         /// </summary>
         [JsonProperty("html")]
         public string Html { get; set; }
+
+        /// <summary>
+        /// auto (default): the main article, or all text when no article is found; article: the main article only; full: all visible text minus navigation, sidebars and banners, for emails, homepages and other non-article HTML
+        /// </summary>
+        [JsonProperty("mode")]
+        public string Mode { get; set; }
     }
 }

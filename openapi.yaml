@@ -71,6 +71,13 @@ paths:
                 html:
                   type: string
                   description: The HTML to convert to text
+                mode:
+                  type: string
+                  description: >-
+                    auto (default): the main article, or all text when no
+                    article is found; article: the main article only; full: all
+                    visible text minus navigation, sidebars and banners, for
+                    emails, homepages and other non-article HTML
               required:
                 - html
 components:

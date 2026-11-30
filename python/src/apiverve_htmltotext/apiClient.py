@@ -24,7 +24,8 @@ class ValidationError(HtmltotextAPIClientError):
 class HtmltotextAPIClient:
     # Validation rules for parameters (generated from schema)
     VALIDATION_RULES = {
-        "html": {"type": "string", "required": True}
+        "html": {"type": "string", "required": True},
+        "mode": {"type": "string", "required": False, "default": "auto"}
     }
 
     # Format validation patterns

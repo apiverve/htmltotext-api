@@ -50,7 +50,7 @@ final _formatPatterns = {
 ///
 /// Parameters:
 /// * [html] (required) - The HTML to convert to text
-/// * [mode] - auto (default): the main article, or all text when no article is found; article: the main article only; full: all visible text minus navigation, sidebars and banners, for emails, homepages and other non-article HTML
+/// * [mode] - auto (default): the main article, or all visible text when no article is found or the document is an email or short table-layout page that article extraction would mostly drop; article: the main article only; full: all visible text minus navigation, sidebars and banners, for emails, homepages and other non-article HTML
 class HtmltotextClient {
   final String apiKey;
   final String baseUrl;

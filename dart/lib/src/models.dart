@@ -59,6 +59,7 @@ class HtmltotextData {
   String? text;
   bool? parsed;
   String? extractionMethod;
+  dynamic plainText;
   HtmltotextDataDetectedlanguage? detectedLanguage;
   num? characterCount;
   num? wordCount;
@@ -67,6 +68,7 @@ class HtmltotextData {
     this.text,
     this.parsed,
     this.extractionMethod,
+    this.plainText,
     this.detectedLanguage,
     this.characterCount,
     this.wordCount,
@@ -76,6 +78,7 @@ class HtmltotextData {
       text: json['text'],
       parsed: json['parsed'],
       extractionMethod: json['extractionMethod'],
+      plainText: json['plainText'],
       detectedLanguage: json['detectedLanguage'] != null ? HtmltotextDataDetectedlanguage.fromJson(json['detectedLanguage']) : null,
       characterCount: json['characterCount'],
       wordCount: json['wordCount'],

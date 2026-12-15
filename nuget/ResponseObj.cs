@@ -41,6 +41,9 @@ namespace APIVerve.API.HTMLtoText
         [JsonProperty("extractionMethod")]
         public string ExtractionMethod { get; set; }
 
+        [JsonProperty("plainText")]
+        public object PlainText { get; set; }
+
         [JsonProperty("detectedLanguage")]
         public DetectedLanguage DetectedLanguage { get; set; }
 

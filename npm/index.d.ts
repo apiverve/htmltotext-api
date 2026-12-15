@@ -28,6 +28,7 @@ declare module '@apiverve/htmltotext' {
       text:             null | string;
       parsed:           boolean | null;
       extractionMethod: null | string;
+      plainText:        null;
       detectedLanguage: DetectedLanguage;
       characterCount:   number | null;
       wordCount:        number | null;

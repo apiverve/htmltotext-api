@@ -122,6 +122,7 @@ async function makeRequest() {
     "text": "This is an example paragraph. Anything in the body tag will appear on the page, just like this p tag and its contents.",
     "parsed": true,
     "extractionMethod": "article",
+    "plainText": null,
     "detectedLanguage": {
       "language": "english",
       "confidence": 0.3507446808510638

@@ -50,6 +50,7 @@ paths:
                     appear on the page, just like this p tag and its contents.
                   parsed: true
                   extractionMethod: article
+                  plainText: null
                   detectedLanguage:
                     language: english
                     confidence: 0.3507446808510638
@@ -74,10 +75,12 @@ paths:
                 mode:
                   type: string
                   description: >-
-                    auto (default): the main article, or all text when no
-                    article is found; article: the main article only; full: all
-                    visible text minus navigation, sidebars and banners, for
-                    emails, homepages and other non-article HTML
+                    auto (default): the main article, or all visible text when
+                    no article is found or the document is an email or short
+                    table-layout page that article extraction would mostly drop;
+                    article: the main article only; full: all visible text minus
+                    navigation, sidebars and banners, for emails, homepages and
+                    other non-article HTML
               required:
                 - html
 components:
